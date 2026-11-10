@@ -8,10 +8,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fretboard main\n"
 "Report-Msgid-Bugs-To: https://github.com/bragefuglseth/fretboard/issues\n"
-"POT-Creation-Date: 2026-06-30 23:16+0000\n"
-"PO-Revision-Date: 2026-07-02 17:28+0100\n"
+"POT-Creation-Date: 2026-07-19 20:24+0000\n"
+"PO-Revision-Date: 2026-11-10 22:04+0000\n"
 "Last-Translator: Flynn Peck <cirilla@tuta.io>\n"
-"Language-Team: kw\n"
+"Language-Team: Cornish\n"
 "Language: kw\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,7 +23,7 @@ msgstr ""
 "X-DL-Domain: po\n"
 "X-DL-State: Translating\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 
 #: data/dev.bragefuglseth.Fretboard.desktop.in.in:2
 #: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:7
@@ -49,12 +49,12 @@ msgid ""
 "beginner or an advanced guitarist, you can use Fretboard to practice, learn, "
 "and master your favorite songs!"
 msgstr ""
-"Fatel veu an kord na senys, arta? Fretbordh a as dhywgh kavos kordys gyttern "
-"gans ow jynnskrifa aga henwyn po ow splattya dhedha war'n konna gyttern "
-"kesvewek. Pan vi re kavas kord, hwi a yll arbrevi gans ow chanjya, gweles "
-"agwedhow moy rag seni, po lyververkya rag sawya rag wosa henna. Na fors owgh "
-"dallether po gwarier avonsys, hwi a yll devnydhya Fretbordh rag omassaya, "
-"dyski, ha perfydhhe agas kanow drudh!"
+"Fatel veu senys an kord na, arta? Fretbordh a'gas gweres dhe gavos kordys "
+"gyttern dre jynnskrifa aga henwyn po aga splattya war gonna an gyttern "
+"kesvewek. Pan aswonsowgh kord, hwi a yll arbrevi hag y janjya, gweles moy a "
+"agwedhow rag y seni, po y lyververkya rag y sawya rag diwettha. Na fors mars "
+"esowgh dallether po gwarier avonsys, hwi a yll devnydhya Fretbordh rag "
+"omassaya, dyski, ha perfydhhe agas kanow drudh!"
 
 #: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:21
 msgid ""
@@ -62,9 +62,9 @@ msgid ""
 "great software that is available for the GNOME platform. For more "
 "information, visit the GNOME Circle website."
 msgstr ""
-"Fretbordh yw darn a GNOME Kylgh, ragdres mayth a skoodh an medhelweyth "
-"bryntin kavadow rag an vynk GNOME. Rag moy kedhlow, vysytyewgh an wiasva "
-"GNOME Kylgh."
+"Fretbordh yw darn a GNOME Kylgh, ragdres neb a skoodh an medhelweyth bryntin "
+"usi kavadow rag an vynk GNOME. Rag kedhlow pella, vysytyewgh an wiasva GNOME "
+"Kylgh."
 
 #: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:27
 msgid "Displaying a chord"
@@ -85,7 +85,7 @@ msgstr "An folen lyververkys"
 #. translators: "right-handed" and "left-handed" are enum values, and should not be translated
 #: data/dev.bragefuglseth.Fretboard.gschema.xml:16
 msgid "Can be either “right-handed” or “left-handed”."
-msgstr "A yll bos po “dyghowek” po “kledhek”."
+msgstr "Y hyll bos po “dyghowek” po “kledhek”."
 
 #: data/resources/shortcuts-dialog.ui:6
 msgctxt "shortcut dialog"
@@ -146,19 +146,19 @@ msgstr "Yskynna"
 msgid "Move Down"
 msgstr "Diyskynna"
 
-#: src/widgets/chord_diagram_top_toggle.rs:168
+#: src/widgets/chord_diagram_top_toggle.rs:169
 #, rust-format
 msgid "Not Open ({})"
 msgstr "Nag Ygor ({})"
 
 #. translators: The text between the `{}` markers is the note of the muted string.
-#: src/widgets/chord_diagram_top_toggle.rs:171
+#: src/widgets/chord_diagram_top_toggle.rs:172
 #, rust-format
 msgid "Muted ({})"
 msgstr "Omlavar ({})"
 
 #. translators: The text between the `{}` markers is the note of the open string. "Open" is an adjective, not a verb.
-#: src/widgets/chord_diagram_top_toggle.rs:175
+#: src/widgets/chord_diagram_top_toggle.rs:176
 #, rust-format
 msgid "Open ({})"
 msgstr "Ygor ({})"
@@ -166,11 +166,11 @@ msgstr "Ygor ({})"
 #. translators: keep this short! use only 'chord' or 'name' instead of both if necessary.
 #: src/widgets/chord_name_entry.blp:9 src/widgets/chord_name_entry.blp:12
 msgid "Chord Name"
-msgstr "Hanow Kord"
+msgstr "Hanow an Kord"
 
 #: src/widgets/chord_name_entry.blp:34
 msgid "Confirm"
-msgstr "Konfirmya"
+msgstr "Afydhya"
 
 #: src/widgets/chord_name_entry.blp:49
 msgid "Enharmonic Equivalent"
@@ -182,7 +182,7 @@ msgstr "Pennrol"
 
 #: src/widgets/window.blp:78
 msgid "Chord not found"
-msgstr "Kord nag yw kevys"
+msgstr "Nyns yw kevys an kord ma"
 
 #: src/widgets/window.blp:110
 msgid "View _Variants"
@@ -192,7 +192,7 @@ msgstr "Gweles _Variennow"
 msgid "No Variants"
 msgstr "Variennow Vyth"
 
-#: src/widgets/window.blp:178 src/widgets/window.rs:374
+#: src/widgets/window.blp:178 src/widgets/window.rs:375
 msgid "Bookmarks"
 msgstr "Lyververkys"
 
@@ -221,44 +221,44 @@ msgstr "_Kesunyansow Bysowek"
 msgid "_About Fretboard"
 msgstr "_A-dro dhe Fretbordh"
 
-#: src/widgets/window.rs:297
+#: src/widgets/window.rs:298
 msgid "Remove Bookmark"
 msgstr "Remova Lyververk"
 
-#: src/widgets/window.rs:299
+#: src/widgets/window.rs:300
 msgid "Bookmark"
 msgstr "Lyververk"
 
 #. translators: The text between the `{}` markers becomes a link to the app's issue tracker. Include both of the markers.
-#: src/widgets/window.rs:310
+#: src/widgets/window.rs:311
 #, rust-format
 msgid ""
 "There are no chords with this name in Fretboard’s built-in chord set. If you "
 "think there should be, {}reach out{}."
 msgstr ""
 "Nyns eus kordys gans an hanow ma y'n sett a-bervedh Fretbordh. Mar krysowgh "
-"yma edhom dhe vos, {}ystyn{}."
+"yma edhom dhe vos, {}ystynnewgh{}."
 
-#: src/widgets/window.rs:372
+#: src/widgets/window.rs:373
 msgid "No Bookmarks"
 msgstr "Lyververkys Vyth"
 
 #. Translators: Replace "translator-credits" with your names, one name per line
-#: src/widgets/window.rs:693
+#: src/widgets/window.rs:696
 msgid "translator-credits"
 msgstr "Flynn"
 
-#: src/widgets/window.rs:695
+#: src/widgets/window.rs:698
 msgid "Donate"
 msgstr "Argevri"
 
 #. Translators: Metainfo for the app Keypunch. <https://github.com/bragefuglseth/keypunch>
-#: src/widgets/window.rs:700
+#: src/widgets/window.rs:703
 msgid "Keypunch"
-msgstr "Alhwedhen-Toller"
+msgstr "Toller Alhwedhen"
 
 #. Translators: Metainfo for the app Keypunch. <https://github.com/bragefuglseth/keypunch>
-#: src/widgets/window.rs:702
+#: src/widgets/window.rs:705
 msgid "Practice your typing skills"
 msgstr "Omassaya agas sleyneth jynnskrifa"
 
