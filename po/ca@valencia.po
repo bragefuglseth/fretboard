@@ -1,0 +1,257 @@
+# Catalan (Valencian) translation for Fretboard.
+# Copyright (C) 2026 Fretboard's COPYRIGHT HOLDER
+# This file is distributed under the same license as the Fretboard package.
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fretboard main\n"
+"Report-Msgid-Bugs-To: https://github.com/bragefuglseth/fretboard/issues\n"
+"POT-Creation-Date: 2026-07-19 20:24+0000\n"
+"PO-Revision-Date: 2026-12-07 10:53+0000\n"
+"Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
+"Language-Team: Catalan (Valencian) <Catalan>\n"
+"Language: ca@valencia\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Minairó 1.18.0\n"
+
+#: data/dev.bragefuglseth.Fretboard.desktop.in.in:2
+#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:7
+#: src/widgets/window.blp:5 src/widgets/window.blp:13
+msgid "Fretboard"
+msgstr "Diapasó"
+
+#: data/dev.bragefuglseth.Fretboard.desktop.in.in:3
+#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:8
+msgid "Look up guitar chords"
+msgstr "Consulteu acords de guitarra"
+
+#: data/dev.bragefuglseth.Fretboard.desktop.in.in:9
+msgid "guitar;chords"
+msgstr "guitarra;acords;diapasó;batedor"
+
+#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:13
+msgid ""
+"How was that chord played, again? Fretboard lets you find guitar chords by "
+"typing their names or plotting them on an interactive guitar neck. When you "
+"have identified a chord, you can experiment with changing it, see more ways "
+"to play it, or bookmark it to save it for later. No matter if you are a "
+"beginner or an advanced guitarist, you can use Fretboard to practice, learn, "
+"and master your favorite songs!"
+msgstr ""
+"Com es tocava aquest acord? El Diapasó vos permet trobar acords de guitarra "
+"escrivint els seus noms o dibuixant-los en un coll de guitarra interactiu. "
+"Quan s'ha identificat un acord, es pot experimentar fent-li canvis, veient "
+"més maneres de tocar-lo, o destacar l'acord per guardar-lo per més tard. No "
+"importa si sou un principiant o un guitarrista avançat, podeu utilitzar el "
+"Diapasó per practicar, aprendre i dominar les vostres cançons favorites!"
+
+#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:21
+msgid ""
+"Fretboard is proudly part of GNOME Circle, an initiative that champions the "
+"great software that is available for the GNOME platform. For more "
+"information, visit the GNOME Circle website."
+msgstr ""
+"El Diapasó forma part amb orgull del Cercle del GNOME, una iniciativa que "
+"defensa el gran programari disponible per a la plataforma GNOME. Per a més "
+"informació, visiteu el lloc web del Cercle del GNOME."
+
+#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:27
+msgid "Displaying a chord"
+msgstr "Mostrant un acord"
+
+#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:31
+msgid "Displaying a barre chord"
+msgstr "Mostrant un acord de barra"
+
+#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:35
+msgid "Showing variants of a chord"
+msgstr "Mostrant variants d'un acord"
+
+#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:39
+msgid "The bookmarks page"
+msgstr "La pàgina dels destacats"
+
+#. translators: "right-handed" and "left-handed" are enum values, and should not be translated
+#: data/dev.bragefuglseth.Fretboard.gschema.xml:16
+msgid "Can be either “right-handed” or “left-handed”."
+msgstr "Pot ser «right-handed» o «left-handed»."
+
+#: data/resources/shortcuts-dialog.ui:6
+msgctxt "shortcut dialog"
+msgid "General"
+msgstr "General"
+
+#: data/resources/shortcuts-dialog.ui:9
+msgctxt "shortcut dialog"
+msgid "Open Menu"
+msgstr "Obri el menú"
+
+#. translators: "Empty" is a verb
+#: data/resources/shortcuts-dialog.ui:16
+msgctxt "shortcut dialog"
+msgid "Empty Chord"
+msgstr "Buida l'acord"
+
+#: data/resources/shortcuts-dialog.ui:22
+msgctxt "shortcut dialog"
+msgid "View Chord Variants"
+msgstr "Mostra les variants de l'acord"
+
+#: data/resources/shortcuts-dialog.ui:28
+msgctxt "shortcut dialog"
+msgid "Focus Entry"
+msgstr "Enfoca l'entrada"
+
+#: data/resources/shortcuts-dialog.ui:38
+msgctxt "shortcut dialog"
+msgid "Bookmark Chord"
+msgstr "Destaca l'acord"
+
+#: data/resources/shortcuts-dialog.ui:44
+msgctxt "shortcut dialog"
+msgid "View Bookmarks"
+msgstr "Mostra els destacats"
+
+#: data/resources/shortcuts-dialog.ui:54
+msgctxt "shortcut dialog"
+msgid "Keyboard Shortcuts"
+msgstr "Dreceres del teclat"
+
+#: data/resources/shortcuts-dialog.ui:60
+msgctxt "shortcut dialog"
+msgid "Close Window"
+msgstr "Tanca la finestra"
+
+#: data/resources/shortcuts-dialog.ui:66
+msgctxt "shortcut dialog"
+msgid "Quit"
+msgstr "Ix"
+
+#: src/widgets/barre_spin.blp:9
+msgid "Move Up"
+msgstr "Mou amunt"
+
+#: src/widgets/barre_spin.blp:28
+msgid "Move Down"
+msgstr "Mou avall"
+
+#: src/widgets/chord_diagram_top_toggle.rs:169
+#, rust-format
+msgid "Not Open ({})"
+msgstr "Sense obrir ({})"
+
+#. translators: The text between the `{}` markers is the note of the muted string.
+#: src/widgets/chord_diagram_top_toggle.rs:172
+#, rust-format
+msgid "Muted ({})"
+msgstr "Silenciat ({})"
+
+#. translators: The text between the `{}` markers is the note of the open string. "Open" is an adjective, not a verb.
+#: src/widgets/chord_diagram_top_toggle.rs:176
+#, rust-format
+msgid "Open ({})"
+msgstr "Obert ({})"
+
+#. translators: keep this short! use only 'chord' or 'name' instead of both if necessary.
+#: src/widgets/chord_name_entry.blp:9 src/widgets/chord_name_entry.blp:12
+msgid "Chord Name"
+msgstr "Nom de l'acord"
+
+#: src/widgets/chord_name_entry.blp:34
+msgid "Confirm"
+msgstr "Confirma"
+
+#: src/widgets/chord_name_entry.blp:49
+msgid "Enharmonic Equivalent"
+msgstr "Equivalent enharmònic"
+
+#: src/widgets/window.blp:27
+msgid "Main Menu"
+msgstr "Menú principal"
+
+#: src/widgets/window.blp:78
+msgid "Chord not found"
+msgstr "No s'ha trobat l'acord"
+
+#: src/widgets/window.blp:110
+msgid "View _Variants"
+msgstr "Mostra les variants"
+
+#: src/widgets/window.blp:144
+msgid "No Variants"
+msgstr "Sense variants"
+
+#: src/widgets/window.blp:178 src/widgets/window.rs:375
+msgid "Bookmarks"
+msgstr "Adreces d'interés"
+
+#: src/widgets/window.blp:213
+msgid "Guitar Type"
+msgstr "Tipus de guitarra"
+
+#: src/widgets/window.blp:216
+msgid "Right-handed"
+msgstr "Dretana"
+
+#: src/widgets/window.blp:222
+msgid "Left-handed"
+msgstr "Esquerrana"
+
+#. translators: "Empty" is a verb
+#: src/widgets/window.blp:231
+msgid "_Empty Chord"
+msgstr "_Acord buit"
+
+#: src/widgets/window.blp:238
+msgid "_Keyboard Shortcuts"
+msgstr "_Dreceres de teclat"
+
+#: src/widgets/window.blp:243
+msgid "_About Fretboard"
+msgstr "_Quant al Diapasó"
+
+#: src/widgets/window.rs:298
+msgid "Remove Bookmark"
+msgstr "Elimina el destacat"
+
+#: src/widgets/window.rs:300
+msgid "Bookmark"
+msgstr "Destaca"
+
+#. translators: The text between the `{}` markers becomes a link to the app's issue tracker. Include both of the markers.
+#: src/widgets/window.rs:311
+#, rust-format
+msgid ""
+"There are no chords with this name in Fretboard’s built-in chord set. If you "
+"think there should be, {}reach out{}."
+msgstr ""
+"No hi ha acords amb aquest nom al conjunt d'acords integrats al Diapasó. Si "
+"creieu que n'hi hauria d'haver, {}contacteu-nos{}."
+
+#: src/widgets/window.rs:373
+msgid "No Bookmarks"
+msgstr "Sense destacats"
+
+#. Translators: Replace "translator-credits" with your names, one name per line
+#: src/widgets/window.rs:696
+msgid "translator-credits"
+msgstr ""
+"Victor Dargallo <victordargallo@disroot.org>\n"
+"Xavi Ivars <xavi.ivars@gmail.com>"
+
+#: src/widgets/window.rs:698
+msgid "Donate"
+msgstr "Donacions"
+
+#. Translators: Metainfo for the app Keypunch. <https://github.com/bragefuglseth/keypunch>
+#: src/widgets/window.rs:703
+msgid "Keypunch"
+msgstr "Keypunch"
+
+#. Translators: Metainfo for the app Keypunch. <https://github.com/bragefuglseth/keypunch>
+#: src/widgets/window.rs:705
+msgid "Practice your typing skills"
+msgstr "Practiqueu les vostres habilitats d'escriptura"
