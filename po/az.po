@@ -2,220 +2,230 @@
 # Copyright (C) 2025 Fretboard's COPYRIGHT HOLDER
 # This file is distributed under the same license as the Fretboard package.
 # Ramal Rəhimov <jhoaluman@gmail.com>, 2025.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Fretboard main\n"
 "Report-Msgid-Bugs-To: https://github.com/bragefuglseth/fretboard/issues\n"
-"POT-Creation-Date: 2025-05-25 15:25+0000\n"
-"PO-Revision-Date: 2025-06-12 14:43+0400\n"
-"Last-Translator: Ramal Rəhimov <jhoaluman@gmail.com>\n"
-"Language-Team: Azerbaijani <contact@azlinux.org>\n"
+"POT-Creation-Date: 2026-07-19 20:24+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Gtranslator 46.0\n"
 
-#: data/dev.bragefuglseth.Fretboard.desktop.in.in:3
-#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:7
+#: data/dev.bragefuglseth.Fretboard.desktop.in.in:2 data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:7 src/widgets/window.blp:5 src/widgets/window.blp:13
 msgid "Fretboard"
 msgstr "Fretboard"
 
-#: data/dev.bragefuglseth.Fretboard.desktop.in.in:4
-#: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:8
+#: data/dev.bragefuglseth.Fretboard.desktop.in.in:3 data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:8
 msgid "Look up guitar chords"
-msgstr ""
+msgstr "Gitara akkordlarını axtarın"
 
-#: data/dev.bragefuglseth.Fretboard.desktop.in.in:10
+#: data/dev.bragefuglseth.Fretboard.desktop.in.in:9
 msgid "guitar;chords"
-msgstr ""
+msgstr "gitara;akkord;akkordlar;guitar;chords"
 
 #: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:13
-msgid ""
-"How was that chord played, again? Fretboard lets you find guitar chords by "
-"typing their names or plotting them on an interactive guitar neck. When you "
-"have identified a chord, you can experiment with changing it, see more ways "
-"to play it, or bookmark it to save it for later. No matter if you are a "
-"beginner or an advanced guitarist, you can use Fretboard to practice, learn, "
-"and master your favorite songs!"
-msgstr ""
+msgid "How was that chord played, again? Fretboard lets you find guitar chords by typing their names or plotting them on an interactive guitar neck. When you have identified a chord, you can experiment with changing it, see more ways to play it, or bookmark it to save it for later. No matter if you are a beginner or an advanced guitarist, you can use Fretboard to practice, learn, and master your favorite songs!"
+msgstr "O akkord necə çalınırdı? Fretboard gitara akkordlarını adını yazaraq və ya interaktiv gitara qolunda işarələyərək tapmağa imkan verir. Akkordu tapdıqdan sonra onu dəyişə, başqa çalınma üsullarına baxa və ya sonra üçün əlfəcinlərə əlavə edə bilərsiniz. Yeni başlayan və ya təcrübəli gitaraçı olmağınızdan asılı olmayaraq, Fretboard ilə sevimli mahnılarınızı məşq edə, öyrənə və mənimsəyə bilərsiniz!"
 
 #: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:21
-msgid ""
-"Fretboard is proudly part of GNOME Circle, an initiative that champions the "
-"great software that is available for the GNOME platform. For more "
-"information, visit the GNOME Circle website."
-msgstr ""
+msgid "Fretboard is proudly part of GNOME Circle, an initiative that champions the great software that is available for the GNOME platform. For more information, visit the GNOME Circle website."
+msgstr "Fretboard GNOME platforması üçün əla proqramları tanıdan GNOME Circle təşəbbüsünün bir hissəsidir. Ətraflı məlumat üçün GNOME Circle saytına keçin."
 
 #: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:27
 msgid "Displaying a chord"
-msgstr ""
+msgstr "Akkordun göstərilməsi"
 
 #: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:31
 msgid "Displaying a barre chord"
-msgstr ""
+msgstr "Barre akkordunun göstərilməsi"
 
 #: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:35
 msgid "Showing variants of a chord"
-msgstr ""
+msgstr "Akkordun variantlarının göstərilməsi"
 
 #: data/dev.bragefuglseth.Fretboard.metainfo.xml.in.in:39
 msgid "The bookmarks page"
-msgstr ""
+msgstr "Əlfəcinlər səhifəsi"
 
 #. translators: "right-handed" and "left-handed" are enum values, and should not be translated
 #: data/dev.bragefuglseth.Fretboard.gschema.xml:16
-msgid "Can be either \"right-handed\" or \"left-handed\"."
-msgstr ""
+msgid "Can be either “right-handed” or “left-handed”."
+msgstr "“right-handed” və ya “left-handed” ola bilər."
 
-#: data/resources/gtk/help-overlay.ui:12
+#: data/resources/shortcuts-dialog.ui:6
+msgctxt "shortcut dialog"
 msgid "General"
-msgstr ""
+msgstr "Ümumi"
 
-#: data/resources/gtk/help-overlay.ui:15
+#: data/resources/shortcuts-dialog.ui:9
+msgctxt "shortcut dialog"
+msgid "Open Menu"
+msgstr "Menyunu aç"
+
+#. translators: "Empty" is a verb
+#: data/resources/shortcuts-dialog.ui:16
+msgctxt "shortcut dialog"
 msgid "Empty Chord"
-msgstr ""
+msgstr "Akkordu təmizlə"
 
-#: data/resources/gtk/help-overlay.ui:21
-msgid "Bookmark Chord"
-msgstr ""
-
-#: data/resources/gtk/help-overlay.ui:27
-msgid "View Bookmarks"
-msgstr ""
-
-#: data/resources/gtk/help-overlay.ui:33
+#: data/resources/shortcuts-dialog.ui:22
+msgctxt "shortcut dialog"
 msgid "View Chord Variants"
-msgstr ""
+msgstr "Akkordun variantlarına bax"
 
-#: data/resources/gtk/help-overlay.ui:39
+#: data/resources/shortcuts-dialog.ui:28
+msgctxt "shortcut dialog"
 msgid "Focus Entry"
-msgstr ""
+msgstr "Giriş sahəsinə keç"
 
-#: data/resources/gtk/help-overlay.ui:45
-msgid "View Shortcuts"
-msgstr ""
+#: data/resources/shortcuts-dialog.ui:38
+msgctxt "shortcut dialog"
+msgid "Bookmark Chord"
+msgstr "Akkordu əlfəcinlərə əlavə et"
 
-#: data/resources/gtk/help-overlay.ui:51
+#: data/resources/shortcuts-dialog.ui:44
+msgctxt "shortcut dialog"
+msgid "View Bookmarks"
+msgstr "Əlfəcinlərə bax"
+
+#: data/resources/shortcuts-dialog.ui:54
+msgctxt "shortcut dialog"
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: data/resources/shortcuts-dialog.ui:60
+msgctxt "shortcut dialog"
 msgid "Close Window"
-msgstr ""
+msgstr "Pəncərəni bağla"
 
-#: data/resources/gtk/help-overlay.ui:57
+#: data/resources/shortcuts-dialog.ui:66
+msgctxt "shortcut dialog"
 msgid "Quit"
-msgstr ""
+msgstr "Çıx"
 
 #: src/widgets/barre_spin.blp:9
 msgid "Move Up"
-msgstr ""
+msgstr "Yuxarı köçür"
 
 #: src/widgets/barre_spin.blp:28
 msgid "Move Down"
-msgstr ""
+msgstr "Aşağı köçür"
 
-#: src/widgets/chord_diagram_top_toggle.rs:168
+#: src/widgets/chord_diagram_top_toggle.rs:169
+#, rust-format
 msgid "Not Open ({})"
-msgstr ""
+msgstr "Açıq deyil ({})"
 
 #. translators: The text between the `{}` markers is the note of the muted string.
-#: src/widgets/chord_diagram_top_toggle.rs:171
+#: src/widgets/chord_diagram_top_toggle.rs:172
+#, rust-format
 msgid "Muted ({})"
-msgstr ""
+msgstr "Səssiz ({})"
 
 #. translators: The text between the `{}` markers is the note of the open string. "Open" is an adjective, not a verb.
-#: src/widgets/chord_diagram_top_toggle.rs:175
+#: src/widgets/chord_diagram_top_toggle.rs:176
+#, rust-format
 msgid "Open ({})"
-msgstr ""
+msgstr "Açıq ({})"
 
 #. translators: keep this short! use only 'chord' or 'name' instead of both if necessary.
 #: src/widgets/chord_name_entry.blp:9 src/widgets/chord_name_entry.blp:12
 msgid "Chord Name"
-msgstr ""
+msgstr "Akkordun adı"
 
 #: src/widgets/chord_name_entry.blp:34
 msgid "Confirm"
-msgstr ""
+msgstr "Təsdiqlə"
 
 #: src/widgets/chord_name_entry.blp:49
 msgid "Enharmonic Equivalent"
-msgstr ""
+msgstr "Enharmonik ekvivalent"
 
 #: src/widgets/window.blp:27
 msgid "Main Menu"
-msgstr ""
+msgstr "Əsas menyu"
 
 #: src/widgets/window.blp:78
 msgid "Chord not found"
-msgstr ""
+msgstr "Akkord tapılmadı"
 
 #: src/widgets/window.blp:110
 msgid "View _Variants"
-msgstr ""
+msgstr "_Variantlara bax"
 
 #: src/widgets/window.blp:144
 msgid "No Variants"
-msgstr ""
+msgstr "Variant yoxdur"
 
-#: src/widgets/window.blp:178 src/widgets/window.rs:374
+#: src/widgets/window.blp:178 src/widgets/window.rs:375
 msgid "Bookmarks"
-msgstr ""
+msgstr "Əlfəcinlər"
 
 #: src/widgets/window.blp:213
 msgid "Guitar Type"
-msgstr ""
+msgstr "Gitaranın növü"
 
 #: src/widgets/window.blp:216
 msgid "Right-handed"
-msgstr ""
+msgstr "Sağaxay"
 
 #: src/widgets/window.blp:222
 msgid "Left-handed"
-msgstr ""
+msgstr "Solaxay"
 
 #. translators: "Empty" is a verb
 #: src/widgets/window.blp:231
 msgid "_Empty Chord"
-msgstr ""
+msgstr "Akkordu _təmizlə"
 
 #: src/widgets/window.blp:238
 msgid "_Keyboard Shortcuts"
-msgstr ""
+msgstr "_Klaviatura qısayolları"
 
 #: src/widgets/window.blp:243
 msgid "_About Fretboard"
-msgstr ""
+msgstr "Fretboard _haqqında"
 
-#: src/widgets/window.rs:297
+#: src/widgets/window.rs:298
 msgid "Remove Bookmark"
-msgstr ""
+msgstr "Əlfəcini sil"
 
-#: src/widgets/window.rs:299
+#: src/widgets/window.rs:300
 msgid "Bookmark"
-msgstr ""
+msgstr "Əlfəcin"
 
 #. translators: The text between the `{}` markers becomes a link to the app's issue tracker. Include both of the markers.
-#: src/widgets/window.rs:310
-msgid ""
-"There are no chords with this name in Fretboard’s built-in chord set. If you "
-"think there should be, {}reach out{}."
-msgstr ""
+#: src/widgets/window.rs:311
+#, rust-format
+msgid "There are no chords with this name in Fretboard’s built-in chord set. If you think there should be, {}reach out{}."
+msgstr "Fretboard-un daxili akkordlar dəstində bu adlı akkord yoxdur. Olmalı olduğunu düşünürsünüzsə, {}bizimlə əlaqə saxlayın{}."
 
-#: src/widgets/window.rs:372
+#: src/widgets/window.rs:373
 msgid "No Bookmarks"
-msgstr ""
+msgstr "Əlfəcin yoxdur"
 
 #. Translators: Replace "translator-credits" with your names, one name per line
-#: src/widgets/window.rs:693
+#: src/widgets/window.rs:696
 msgid "translator-credits"
-msgstr ""
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>"
 
-#. Translators: Metainfo for the app Keypunch. <https://github.com/bragefuglseth/keypunch>
 #: src/widgets/window.rs:698
-msgid "Keypunch"
-msgstr ""
+msgid "Donate"
+msgstr "İanə et"
 
 #. Translators: Metainfo for the app Keypunch. <https://github.com/bragefuglseth/keypunch>
-#: src/widgets/window.rs:700
+#: src/widgets/window.rs:703
+msgid "Keypunch"
+msgstr "Keypunch"
+
+#. Translators: Metainfo for the app Keypunch. <https://github.com/bragefuglseth/keypunch>
+#: src/widgets/window.rs:705
 msgid "Practice your typing skills"
-msgstr ""
+msgstr "Yazı bacarıqlarınızı məşq edin"
